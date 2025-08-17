@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JS</h1>
+    <p>asking users what they want</p>
+    <script>
+
+        
+    let num1 = prompt("Enter first number:");
+    let num2 = prompt("Enter second number:");
+    num1 = Number( num1);
+    num2 = Number( num2);
+
+    let choice = prompt("Enter your choice: 1 for Add , 2 for Subtract");
+    choice = Number(choice);
+
+
+    if (choice == 1) {
+    let result = num1 + num2;
+     console.log("Result (Addition):", result);
+  } 
+    else if (choice == 2) {
+    let result = num1 - num2;
+    console.log("Result (Subtraction):", result);
+  }  
+    else {
+    console.log("Invalid choice! Please enter 1 or 2.");
+  }
+
+    
+    </script>
+</body>
+</html>
